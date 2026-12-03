@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/home/holly/Documents/C Programs/HelloWorld/build",
-  "command": "/usr/sbin/gcc -g -std=c2x -o CMakeFiles/HelloWorld.dir/main.c.o -c \"/home/holly/Documents/C Programs/HelloWorld/main.c\"",
-  "file": "/home/holly/Documents/C Programs/HelloWorld/main.c",
-  "output": "/home/holly/Documents/C Programs/HelloWorld/build/CMakeFiles/HelloWorld.dir/main.c.o"
-}
-]

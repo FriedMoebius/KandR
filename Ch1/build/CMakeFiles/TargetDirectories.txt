@@ -1,3 +1,0 @@
-/home/holly/Documents/C Programs/HelloWorld/build/CMakeFiles/HelloWorld.dir
-/home/holly/Documents/C Programs/HelloWorld/build/CMakeFiles/edit_cache.dir
-/home/holly/Documents/C Programs/HelloWorld/build/CMakeFiles/rebuild_cache.dir
