@@ -2,7 +2,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-#include "colors.h"
+#include "../include/colors.h"
 
 #define IN  1 // Inside a word
 #define OUT 0 // Outside a word
