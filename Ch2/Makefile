@@ -1,3 +1,3 @@
 all:
-	gcc -o program main.c
+	gcc -o program main.c -lm
 	./program

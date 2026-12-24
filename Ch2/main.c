@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include <ctype.h>
+#include <math.h>
 
 #include "../include/colors.h"
 
@@ -9,6 +11,6 @@
 
 int main()
 {   
-    printf("Hello, world!");
+    htoiTest();
     return 0;
 }
